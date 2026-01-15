@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>UIDAI Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>UIDAI Aadhaar Enrollment Data</h1>
+<h2>“Aadhaar Enrolment Trends: District-wise Analysis”</h2>
+<div class="header">
+  <img src="head.png" class="logo">
+  <h1>UIDAI Aadhaar Enrollment Dashboard</h1>
+</div>
+
+<button class="btn" onclick="districtChart()">View District-wise Chart</button>
+<button class="btn" onclick="age05Chart()">View Age(0-5)-wise Chart</button>
+<button class="btn" onclick="age517Chart()">View Age(5-17)-wise Chart</button>
+<button class="btn" onclick="age18Chart()">View Age(18)-wise Chart</button>
+<button class="btn" onclick="IndividualChart()">Individual Total-wise Chart</button>
+
+
+<script>
+function districtChart() {
+  window.location.href = "district.html";
+}
+function age05Chart() {
+  window.location.href = "age05.html";
+}
+function age517Chart() {
+  window.location.href = "age517.html";
+}
+function age18Chart() {
+  window.location.href = "age18.html";
+}
+function IndividualChart() {
+  window.location.href = "IndividuaTotal.html";
+}
+</script>
+
+</body>
+</html>
